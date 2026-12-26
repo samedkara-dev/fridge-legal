@@ -10,13 +10,14 @@
 <main>
 <nav><a href="index.html">Fridge</a><a href="support.html">Support</a></nav>
 <h1>Privacy Policy</h1>
-<p class="date">Effective December 20, 2026</p>
+<p class="date">Effective December 26, 2026</p>
 
 <div class="summary">
 <ul>
 <li>No account, no ads, no tracking, no analytics.</li>
 <li>Your kitchen (items, notes, shopping list, history) stays on your device and in your own iCloud. We cannot see it.</li>
 <li>Only when you scan a receipt or grocery photo with Fridge+ does the photo leave your device, so it can be read. We do not keep it.</li>
+<li>Only when you ask for recipes with Fridge+ are the names of your food sent, so recipes can be written from them. We do not keep them.</li>
 </ul>
 </div>
 
@@ -30,17 +31,21 @@
 <div class="card">
 <p><strong>Barcodes (free).</strong> Barcodes are read on your device. To find the product name, Fridge sends the barcode number to <a href="https://world.openfoodfacts.org/privacy">Open Food Facts</a>, an open food product database. Like any website, Open Food Facts receives your IP address with the request. When you pick the right product for a barcode, Fridge remembers that choice on your device.</p>
 <p><strong>Expiry dates.</strong> Reading the date printed on a package happens entirely on your device.</p>
-<p><strong>Receipts and grocery photos (Fridge+).</strong> Before the first upload Fridge asks whether you agree to send photos for reading. If you say no, nothing is sent. If you agree, each photo you scan is sent, together with your app language, over an encrypted connection to our scan server (hosted by Cloudflare), which passes it to <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>’s Claude AI to read the items on it. The result goes straight back to your device. We do not store your photos or the scan results. Anthropic processes the photo as our service provider under its commercial terms, does not use it to train its models, and deletes it according to its <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">commercial data retention policy</a>.</p>
+<p><strong>Receipts and grocery photos (Fridge+).</strong> Before the first upload Fridge asks whether you agree to send photos for reading. If you say no, nothing is sent. If you agree, each photo you scan is sent, together with your app language and region, over an encrypted connection to our scan server (hosted by Cloudflare), which passes it to <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>’s Claude AI to read the items on it. The result goes straight back to your device. We do not store your photos or the scan results. Anthropic processes the photo as our service provider under its commercial terms, does not use it to train its models, and deletes it according to its <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">commercial data retention policy</a>.</p>
 </div>
 <p>Fridge only sees the photos you take with its camera or pick yourself; it never reads your photo library on its own.</p>
 
+<h2>Recipes</h2>
+<p><strong>Quick ideas (free).</strong> The recipe ideas that come with the app are matched to your kitchen on your device. Nothing is sent.</p>
+<p><strong>Written recipes (Fridge+).</strong> Before the first request Fridge asks whether you agree to send your food list. If you say no, nothing is sent. If you agree, each time you tap the button Fridge sends the names of the food in your kitchen, how many days each has left and whether it is open, together with your app language and region, over an encrypted connection to our server (hosted by Cloudflare), which passes them to Anthropic’s Claude AI to write the recipes. Your notes, prices and shopping list are not sent. We do not store the list or the recipes; the last recipes are kept on your device. Anthropic processes the list under the same terms as your photos.</p>
+
 <h2>Purchases</h2>
-<p>Fridge+ is sold through Apple. Apple handles payment, and we never see your payment details, name or Apple Account. When you scan a receipt or photo, the app sends our scan server the subscription receipt that Apple signed, so the server can ask Apple whether your subscription is active. The server then keeps, under the anonymous purchase number Apple assigns to your subscription:</p>
+<p>Fridge+ is sold through Apple. Apple handles payment, and we never see your payment details, name or Apple Account. When you scan a receipt or photo, or ask for recipes, the app sends our server the subscription receipt that Apple signed, so the server can ask Apple whether your subscription is active. The server then keeps, under the anonymous purchase number Apple assigns to your subscription:</p>
 <ul>
 <li>whether the subscription is active — for up to 1 hour;</li>
-<li>how many scans you used today and this month, to apply fair-use limits — for up to 40 days.</li>
+<li>how many scans and recipe requests you used today and this month, to apply fair-use limits — for up to 40 days.</li>
 </ul>
-<p>Our hosting provider keeps short-lived technical logs of the scan server (time, scan type, amount of AI processing used, errors) for a few days to keep the service running. They contain no photos and no scan results.</p>
+<p>Our hosting provider keeps short-lived technical logs of the server (time, type of request, number of items, amount of AI processing used, errors) for a few days to keep the service running. They contain no photos, food names, scan results or recipes.</p>
 
 <h2>Notifications and Apple Reminders</h2>
 <p>Expiry reminders are scheduled on your device by iOS. If you turn on Apple Reminders sync, Fridge writes your shopping list to a list in the Reminders app on your device; Apple syncs that list with your iCloud as with any reminder.</p>
@@ -49,14 +54,14 @@
 <p>We do not collect your name, email address, contacts, location, advertising identifier or browsing activity, and we do not use analytics or advertising tools. If you share crash reports and diagnostics with developers in iOS Settings, Apple may pass anonymous crash reports to us.</p>
 
 <h2>Legal bases (EEA, UK and Switzerland)</h2>
-<p>We send a photo for reading because you asked for that scan (performance of a contract) and after you agreed to it (consent, which you can withdraw by simply not using Receipt or AI Photo). We check your subscription and count scans to provide the Fridge+ service you bought and to prevent abuse (contract and legitimate interest). Our service providers Cloudflare and Anthropic may process data in the United States and other countries under their data processing terms.</p>
+<p>We send a photo for reading, or your food list for recipes, because you asked for it (performance of a contract) and after you agreed to it (consent, which you can withdraw by simply not using Receipt, AI Photo or written recipes). We check your subscription and count scans and recipe requests to provide the Fridge+ service you bought and to prevent abuse (contract and legitimate interest). Our service providers Cloudflare and Anthropic may process data in the United States and other countries under their data processing terms.</p>
 
 <h2>Your choices and rights</h2>
 <ul>
 <li>Delete any item, note or history entry in the app. Deleting the app removes the data on that device.</li>
 <li>Delete the iCloud copy in iOS Settings › your name › iCloud › Manage Account Storage › Fridge.</li>
-<li>Scan counters and subscription status on our server expire on their own (see above).</li>
-<li>You may ask us about, or ask us to delete, any data related to you at <a href="mailto:samed.dev.help@gmail.com">samed.dev.help@gmail.com</a>, and you may complain to your data protection authority. Because we hold no name or account, we may need the purchase number from your App Store receipt to find your scan counters.</li>
+<li>Scan and recipe counters and subscription status on our server expire on their own (see above).</li>
+<li>You may ask us about, or ask us to delete, any data related to you at <a href="mailto:samed.dev.help@gmail.com">samed.dev.help@gmail.com</a>, and you may complain to your data protection authority. Because we hold no name or account, we may need the purchase number from your App Store receipt to find your counters.</li>
 </ul>
 
 <h2>Children</h2>
